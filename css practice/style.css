@@ -1,0 +1,20 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#heading {
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: overline;
+    font-weight: 900;
+    font-family: "Diplomata", serif;
+    font-size: 20px;
+    line-height: normal;
+}
+
+#outer{
+    font-size: 25px;
+}
+#inner{
+    font-size: 12px;
+}
